@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Pace — Read at your rhythm",
+    "slug": "pace-reading",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "scheme": "pace",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.pace.reading"
+    },
+    "android": {
+      "package": "app.pace.reading",
+      "adaptiveIcon": {
+        "backgroundColor": "#17231D"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "Pace — Read at your rhythm",
+      "shortName": "Pace",
+      "description": "A calm, adjustable word-by-word reader with your library nearby.",
+      "themeColor": "#17231D",
+      "backgroundColor": "#17231D",
+      "display": "standalone",
+      "orientation": "portrait",
+      "startUrl": "./",
+      "scope": "./"
+    }
+  }
+}
